@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+D:\Miniproject\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+771700345.index
+1559832747.index
+4022784022.index
+1802233991.index
+827407145.index
+948036921.index
